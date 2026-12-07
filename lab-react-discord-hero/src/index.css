@@ -1,0 +1,128 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  
+  width: 99vw; 
+  height: 4vh;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+
+ 
+}
+.navbar .logo1{
+  height: 32px;
+  width: 120px;
+  margin-left: 25%;
+}
+.navbar .menu {
+  height: 30px;
+  width: 40px;
+  margin-right: 10%;
+ 
+}
+
+body {
+
+background-color: rgb(52, 52, 187);
+color: white ;
+}
+:root {
+  font-family: 'Roboto', sans-serif;
+
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 900;
+  color: var(--text-h);
+  font-family: 'Poppins', sans-serif;
+  line-height: 90%;
+  padding-top: 10%;
+  margin-left: 4%;
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin-bottom: 8%;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+    line-height: 200%;
+   
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+   
+  }
+}
+.homepage p {
+
+  
+  line-height: 200%;
+  margin-left: 2.5%;
+
+}
+.footer .pic{
+
+  display: flex;
+margin-left: 45%;
+}
+
+.homepage .download {
+
+width: 15%;
+ height: 70%;
+ background-color:white ;
+color: black;
+shape-outside: none;
+border-radius: 50px;
+font-size: larger;
+margin-right: 80%;
+border-color: black;
+}
+
+.homepage .discord {
+  margin-right: 72%;
+color: white;
+background-color: black;
+  width: 320px;
+  height: 70%;
+  shape-outside: none;
+  border-radius:50px;
+  font-size: larger;
+  border-color: black;
+
+
+}
+.homepage .buttons {
+align-items: center;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 2%;
+ 
+  
+  
+}
+  .homepage .contents {
+
+    display: flex;
+    justify-content:center ;
+    flex-direction: column;
+  }
