@@ -1,0 +1,58 @@
+.logo {
+  max-width: 120px;
+}
+.menuIcon {
+  max-width: 30px;
+}
+
+.nav-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+.hero-header {
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw + 1rem, 4.5rem);
+  line-height: 0.95;
+  margin-bottom: 2rem;
+}
+
+p {
+  max-width: 550px;
+  line-height: 1.5;
+  padding-bottom: 2rem;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 0.8rem 2rem;
+  margin-top: 1rem;
+  width: fit-content;
+  border-radius: 50px;
+}
+
+.downloadBtn {
+  background-color: white;
+  color: black;
+}
+
+.openBtn {
+  background-color: black;
+  color: white;
+}
+
+.background-image {
+  width: 50vw;
+  max-width: 650px;
+  height: auto;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
