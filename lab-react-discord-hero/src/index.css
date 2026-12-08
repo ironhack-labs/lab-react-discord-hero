@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #1e50e8;
+  color: #ffffff;
+}
+
+
+.hero {
+  background-image: url('../src/assets/discord-background.png');
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: 580px auto;
+
+  width: 130%;
+  min-height: 70vh;
+  position: relative;
+  padding: 28px 36px; 
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+
+.logo {
+  background-image: url('../src/assets/Discord-logo.png');
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: contain;
+
+  width: 150px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+.menu-icon {
+  background-image: url('../src/assets/menu-logo.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  width: 40px;
+  height: 40px;
+  width: 50%;
+}
+
+
+.hero-content h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  font-size: 58px;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+
+.hero-content p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.65;
+  max-width: 550px;
+  margin-bottom: 32px;
+}
+
+
+.btn {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.logo,
+.menu-icon {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 105px;
+  max-width: 550px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  line-height: 1.65;
+  font-weight: 500;
+  max-width: 550px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 17px 32px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.btn-download {
+  background: #ffffff;
+  color: #23272a;
+}
+
+.btn-browser {
+  background: #23272a;
+  color: #ffffff;
+}
+
