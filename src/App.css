@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #404eed;
+  color: #ffffff;
+}
+
+.App {
+  position: relative;
+  min-height: 100vh;
+  background-color: #404eed;
+  padding: 32px 60px;
+  overflow: hidden;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.discordLogo {
+  height: 28px;
+}
+
+.menuIcon {
+  height: 28px;
+  cursor: pointer;
+}
+
+
+.hero-content {
+  max-width: 520px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  font-size: 3.5rem;
+  line-height: 1.05;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+
+.hero-content p {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.buttons button {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 16px 28px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.buttons button:hover {
+  opacity: 0.9;
+}
+
+.whiteButton {
+  background-color: #ffffff;
+  color: #23272a;
+}
+
+.blackButton {
+  background-color: #23272a;
+  color: #ffffff;
+}
+
+
+.heroBackground {
+  position: absolute;
+  bottom: 0;
+  right: 40px;
+  width: 580px;
+  max-width: 55%;
+  z-index: 1;
+}
